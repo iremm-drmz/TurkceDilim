@@ -1,0 +1,21 @@
+dene {
+    sayi x = 10 / 0
+    yazdir(x)
+} hataYakala(sorun) {
+    yazdir("Uygulama cokmesi engellendi! Hata Nedeni: ")
+    yazdir(sorun)
+}
+
+sinif Araba {
+    sayi hiz = 100
+    sayi renk = "Kirmizi"
+    
+    fonksiyon calistir() {
+        yazdir("Araba calistirildi! Hiz:")
+        yazdir(hiz)
+    }
+}
+
+sayi benimArabam = yeni Araba()
+yazdir(benimArabam.renk)
+benimArabam.calistir()

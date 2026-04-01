@@ -1,0 +1,10 @@
+puan = 85
+eger puan > 50
+    yesil_yap
+    yazdir "Tebrikler Gectin!"
+degilse
+    kirmizi_yap
+    yazdir "Maalesef Kaldin!"
+
+beyaz_yap
+yazdir "Sistem sonu."
